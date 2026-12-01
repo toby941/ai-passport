@@ -1,0 +1,3 @@
+# Each experiment project is self-contained: idf.py writes its own lock file
+# next to the project, while the authoritative pins live in the repository root.
+dependencies.lock
