@@ -1,0 +1,5 @@
+# Experiment overrides, applied after the repository sdkconfig.defaults.
+#
+# Bluetooth is not used here, and switching NimBLE off frees the heap that the
+# 2,400-byte strip buffer and the WiFi stack need on a board without PSRAM.
+# CONFIG_BT_ENABLED is not set

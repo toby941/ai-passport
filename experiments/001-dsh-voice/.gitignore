@@ -1,0 +1,5 @@
+# Local credentials for this experiment; never commit them.
+main/secrets.h
+
+# Python bytecode from running the host tests.
+__pycache__/
