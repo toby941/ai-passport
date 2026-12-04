@@ -13,6 +13,7 @@ AI Passport 的个人固件实验区：一个点子一个文件夹，各自可�
 experiments/
   _template/        脚手架：复制这个文件夹开始新实验
   001-<slug>/       一个实验一个文件夹
+  notes/            跨实验的记录，例如真机验收结果
   tools/            本实验区的小工具
   README.md         英文版
 ```

@@ -15,6 +15,7 @@ back to `FoloToy/ai-passport`.
 experiments/
   _template/        scaffold: copy this folder to start a new experiment
   001-<slug>/       one experiment per folder
+  notes/            cross-experiment records, such as device acceptance runs
   tools/            helpers for this lab
   README.md         this file
 ```
