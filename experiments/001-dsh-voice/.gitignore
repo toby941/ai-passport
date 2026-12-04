@@ -3,3 +3,6 @@ main/secrets.h
 
 # Python bytecode from running the host tests.
 __pycache__/
+
+# Bridge virtual environment (Python 3.12; see README requirements).
+host/.venv/

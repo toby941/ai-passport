@@ -1,6 +1,8 @@
 // Minimal Wi-Fi STA join for the voice bridge experiment.
 #pragma once
 
+#include <stdbool.h>
+
 #include "esp_err.h"
 
 // Joins the given AP and returns once an IP address is assigned.

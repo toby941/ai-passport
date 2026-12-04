@@ -116,7 +116,9 @@ Record the result of each item on the real board.
 
 ## Status
 
-- Host side: compiled, unit tested (17 cases) and exercised end to end over a real
+- Host side: compiled, unit tested (18 cases) and exercised end to end over a real
   socket with `--echo`.
-- Firmware: **never built in this workspace** (no ESP-IDF installed) and never run
-  on a board; treat every device claim as unverified until the acceptance list passes.
+- Firmware: builds clean with ESP-IDF v5.5.3 - zero warnings, image 1,290,736 bytes,
+  DRAM 145,032 of 321,296 bytes (45%), 85% of the 7.9 MB app partition free.
+- Firmware on a board: **never run**. Every item in the acceptance list above is
+  unverified; only the compile stage is proven.

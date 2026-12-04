@@ -64,7 +64,7 @@ void ui_init(void)
 
     s_screen = lv_obj_create(NULL);
     lv_obj_set_style_bg_color(s_screen, lv_color_hex(UI_BG), 0);
-    lv_obj_remove_flag(s_screen, LV_OBJ_FLAG_SCROLLABLE);
+    lv_obj_set_scrollable(s_screen, false);
 
     s_title = lv_label_create(s_screen);
     lv_obj_set_style_text_color(s_title, lv_color_hex(UI_INK), 0);
@@ -92,7 +92,7 @@ static void set_texts(const char *title, const char *detail, uint32_t title_colo
         return;
     }
     if (s_in_answer) {
-        lv_obj_remove_flag(s_screen, LV_OBJ_FLAG_HIDDEN);
+        lv_obj_set_hidden(s_screen, false);
         s_in_answer = false;
     }
     lv_obj_set_style_text_color(s_title, lv_color_hex(title_color), 0);
@@ -120,7 +120,7 @@ void ui_begin_answer(uint16_t width, uint16_t height, uint8_t page, uint16_t pag
     }
     if (!s_in_answer && s_screen != NULL) {
         if (bsp_lvgl_lock(500)) {
-            lv_obj_add_flag(s_screen, LV_OBJ_FLAG_HIDDEN);
+            lv_obj_set_hidden(s_screen, true);
             s_in_answer = true;
             bsp_lvgl_unlock();
         }

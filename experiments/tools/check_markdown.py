@@ -22,7 +22,10 @@ LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 HTML_LINK_RE = re.compile(r"\bhref\s*=\s*['\"]([^'\"]+)['\"]", re.IGNORECASE)
 
 errors: list[str] = []
-markdown = {p for p in TREE.rglob("*.md")}
+# Vendored sources and build output are not ours to police: idf.py downloads
+# managed_components/ on first build, and git already ignores all of these.
+SKIP_DIRS = {"managed_components", "build", ".git", "__pycache__"}
+markdown = {p for p in TREE.rglob("*.md") if not (set(p.parts) & SKIP_DIRS)}
 
 for path in sorted(markdown):
     rel = path.relative_to(ROOT).as_posix()
